@@ -69,7 +69,7 @@ export const portfolioData = {
   // Tout le reste est du texte libre. Les valeurs ci-dessous sont des exemples.
   // ============================================================
   objectif: {
-    actif: true,
+    actif: false,
     statut: "Recherche active",
     types: ["Stage"],
     intitule: "À la recherche d'un stage de 3 mois à partir d'avril",
@@ -83,7 +83,7 @@ export const portfolioData = {
   },
 
   objectiffalse: {
-    actif: false,
+    actif: true,
     statut: "Recherche active",
     types: ["Alternance"],
     intitule: "À la recherche d'une alternance en Data & Business Intelligence",
@@ -94,8 +94,12 @@ export const portfolioData = {
     lieu: "Rennes et alentours, ou à distance",
     domaines: [
       "Data & Business Intelligence",
-      "Analyse de données",
-      "Systèmes d'information"
+      "Analyse et visualisation de données",
+      "Business Analytics",
+      "Data Engineering",
+      "Bases de données et SQL",
+      "Développement informatique",
+      "Systèmes d'information"    
     ],
     misAJour: "Octobre 2026",
   },
