@@ -82,7 +82,7 @@ export const portfolioData = {
     misAJour: "Octobre 2026", // affiché dans la fenêtre d'accueil (laisse vide "" pour le masquer)
   },
 
-  objectiffalse: {
+  objectif: {
     actif: true,
     statut: "Recherche active",
     types: ["Alternance"],
@@ -92,15 +92,7 @@ export const portfolioData = {
     disponibilite: "À partir de septembre 2027",
     rythme: "Alternance",
     lieu: "Rennes et alentours, ou à distance",
-    domaines: [
-      "Data & Business Intelligence",
-      "Analyse et visualisation de données",
-      "Business Analytics",
-      "Data Engineering",
-      "Bases de données et SQL",
-      "Développement informatique",
-      "Systèmes d'information"    
-    ],
+    domaines: ["Systèmes d'information", "Data et BI", "Développement web et mobile"],
     misAJour: "Octobre 2026",
   },
 
