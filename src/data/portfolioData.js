@@ -236,12 +236,15 @@ export const portfolioData = {
     },
     {
       id: 2,
-      titre: "Système d'automatisation réseau",
-      description: "Développement d’un logiciel Python avec interface graphique pour automatiser la sauvegarde, la synchronisation et la restauration des configurations d’équipements réseau.",
-      tech: ["Python", "Paramiko", "Netmiko"],
+      titre: "Nettoyage et qualité des données avec Python",
+      description: "Développement d’un processus de nettoyage et d’analyse de la qualité des données commerciales avec Python et Pandas. Identification des valeurs manquantes, détection des doublons, standardisation des données textuelles et traitement des anomalies numériques.",
+      tech: ["Python", "Pandas", "Jupyter Notebook"],
       liens: [
-        { nom: "GitHub", url: "https://github.com/biaoumarsouk/save-config-pro", type: "github" }, // liens contenant "..." sont masqués
-        { nom: "Documentation", url: "https://drive.google.com/file/d/1fDNN_gcyuI-66nu7hIuQd-Q1POy7tSsK/view?usp=drive_link", type: "drive" },
+        {
+          nom: "GitHub",
+          url: "https://github.com/biaoumarsouk/nettoyage_donn-es",
+          type: "github"
+        }
       ],
     },
     {
