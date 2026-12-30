@@ -1240,9 +1240,8 @@ const App = () => {
 
                 <div className="mb-10 max-w-3xl">
                   <p className="text-lg leading-relaxed text-[#52607A]">
-                    Mon évolution s’inscrit dans une trajectoire progressive :
-                    systèmes d’information, Data & Business Intelligence, puis
-                    intelligence artificielle et systèmes intelligents.
+                  Mon évolution s’inscrit dans une trajectoire progressive : un Master MIAGE,
+                  puis l’intelligence artificielle et les systèmes intelligents.
                   </p>
                 </div>
 

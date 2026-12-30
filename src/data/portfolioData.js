@@ -261,12 +261,12 @@ export const portfolioData = {
 
   perspectives: [
     {
-      id: "data",
-      titre: "Développement & Data",
-      sousTitre: "Programmer pour exploiter les données",
-      description: "Approfondir la programmation et les bases de données pour construire des applications et des outils qui transforment les données en informations utiles.",
+      id: "master",
+      titre: "Master MIAGE",
+      sousTitre: "La prochaine étape, en alternance",
+      description: "Poursuivre en Master MIAGE en alternance à la rentrée 2027, pour approfondir la conception de systèmes d'information, le développement et la gestion de projet.",
       icon: "BarChart3",
-      tags: ["Python", "SQL", "Développement", "Data"],
+      tags: ["SI", "Développement", "Data", "Gestion de projet"],
     },
     {
       id: "ia",
