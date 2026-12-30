@@ -58,7 +58,7 @@ export const portfolioData = {
     statut: "L3 MIAGE — ISTIC, Université de Rennes",
     accroche: "Je conçois des systèmes d'information qui aident les organisations à décider avec leurs données.",
     description:
-      "Étudiant en L3 MIAGE à l'ISTIC, je me forme à la conception de systèmes d'information, aux bases de données et à la gestion de projet. Mon objectif : poursuivre en Master MIAGE, parcours DABI. Mon passé en réseaux et en développement web me donne une vraie compréhension technique de ce que je modélise.",
+      "Étudiant en L3 MIAGE à l'ISTIC, je me forme à la conception de systèmes d'information, au développement, aux bases de données et à la gestion de projet. Mon objectif : poursuivre en Master MIAGE en alternance. Mon passé en réseaux et en développement web me donne une vraie compréhension technique de ce que je modélise.",
     cvLink: "/cv-marsouk.pdf", // fichier à placer dans public/
   },
 
@@ -66,34 +66,20 @@ export const portfolioData = {
   // OBJECTIF ACTUEL : c'est ici que tu changes ton objectif à tout moment.
   // - actif: false  → la rubrique et le badge disparaissent du site
   // - types: un ou plusieurs parmi "Stage", "Alternance", "CDD", "CDI"
-  // Tout le reste est du texte libre. Les valeurs ci-dessous sont des exemples.
+  // Tout le reste est du texte libre.
   // ============================================================
-  objectif: {
-    actif: false,
-    statut: "Recherche active",
-    types: ["Stage"],
-    intitule: "À la recherche d'un stage de 3 mois à partir d'avril",
-    details:
-      "Étudiant en L3 MIAGE à l'ISTIC, je cherche un stage de trois mois, à compter d'avril, pour mettre en pratique la conception de systèmes d'information, les bases de données et le développement.",
-    disponibilite: "À partir d'avril 2027",
-    rythme: "Stage de 3 mois",
-    lieu: "Rennes et alentours, ou à distance",
-    domaines: ["Systèmes d'information", "Data et BI", "Développement web et mobile"],
-    misAJour: "Octobre 2026", // affiché dans la fenêtre d'accueil (laisse vide "" pour le masquer)
-  },
-
   objectif: {
     actif: true,
     statut: "Recherche active",
     types: ["Alternance"],
     intitule: "À la recherche d'une alternance pour un Master MIAGE",
     details:
-      "Actuellement en L3 MIAGE à l'ISTIC, je recherche une alternance pour poursuivre mes études en Master MIAGE à la rentrée 2027.",
+      "Actuellement en L3 MIAGE à l'ISTIC, je ferai un stage Développement & DevOps chez Orange d'avril à août 2027 et je recherche une alternance pour poursuivre mes études en Master MIAGE à la rentrée 2027.",
     disponibilite: "À partir de septembre 2027",
     rythme: "Alternance",
     lieu: "Rennes et alentours, ou à distance",
-    domaines: ["Systèmes d'information", "Data et BI", "Développement web et mobile"],
-    misAJour: "Décembre 2026",
+    domaines: ["Systèmes d'information", "Data et BI", "Développement web full-stack"],
+    misAJour: "Décembre 2026", // affiché dans la fenêtre d'accueil (laisse vide "" pour le masquer)
   },
 
   aPropos: {
@@ -105,7 +91,7 @@ export const portfolioData = {
     passion:
       "Les systèmes d'information et la donnée : comprendre un besoin métier, modéliser, puis construire des outils qui aident à décider.",
     bioLongue:
-      "J'ai d'abord étudié l'administration des réseaux à l'ENEAM (Cotonou) et développé en React, React Native et Laravel lors de mes stages. Aujourd'hui en L3 MIAGE à l'ISTIC, je me concentre sur la conception de systèmes d'information, les bases de données et la gestion de projet, avec l'ambition d'intégrer le Master MIAGE parcours DABI.",
+      "J'ai d'abord étudié l'administration des réseaux à l'ENEAM (Cotonou) et développé en React, React Native et Laravel lors de mes stages. Aujourd'hui en L3 MIAGE à l'ISTIC, je me concentre sur la conception de systèmes d'information, le développement, les bases de données et la gestion de projet, avec l'ambition d'intégrer un Master MIAGE. D'avril à août 2027, je rejoindrai Orange à Rennes pour un stage en développement et DevOps.",
     photos: ["/ma-photo.jpg"],
   },
 
@@ -140,6 +126,15 @@ export const portfolioData = {
   ],
 
   experiences: [
+    {
+      id: 5,
+      entreprise: "Orange SA",
+      poste: "Stage à venir · Ingénieur Développement & DevOps",
+      periode: "Avril – août 2027 (à venir)",
+      details:
+        "Stage prévu à Rennes. Au programme : découverte des méthodes de développement logiciel et des pratiques DevOps, analyse du fonctionnement de logiciels existants et montée en compétences sur les réseaux IP et la transmission.",
+      tags: ["Développement", "DevOps", "Réseaux IP", "Transmission"],
+    },
     {
       id: 4,
       entreprise: "Ford High Tech",
@@ -194,7 +189,7 @@ export const portfolioData = {
       periode: "2026 – en cours", // À VÉRIFIER
       enCours: true,
       details:
-        "Formation à la conception de systèmes d'information, aux bases de données et à la gestion de projet. Objectif : poursuivre en Master MIAGE, parcours DABI.",
+        "Formation à la conception de systèmes d'information, aux bases de données et à la gestion de projet. Objectif : poursuivre en Master MIAGE.",
     },
     {
       id: "licence",
@@ -242,7 +237,7 @@ export const portfolioData = {
     {
       id: 2,
       titre: "Système d'automatisation réseau",
-      description:"Développement d’un logiciel Python avec interface graphique pour automatiser la sauvegarde, la synchronisation et la restauration des configurations d’équipements réseau.",
+      description: "Développement d’un logiciel Python avec interface graphique pour automatiser la sauvegarde, la synchronisation et la restauration des configurations d’équipements réseau.",
       tech: ["Python", "Paramiko", "Netmiko"],
       liens: [
         { nom: "GitHub", url: "https://github.com/biaoumarsouk/save-config-pro", type: "github" }, // liens contenant "..." sont masqués
@@ -267,27 +262,27 @@ export const portfolioData = {
   perspectives: [
     {
       id: "data",
-      titre: "Data & Business Intelligence",
-      sousTitre: "Transformer les données en décisions",
-      description: "Approfondir l’analyse de données, la visualisation et la Business Intelligence afin de produire des indicateurs utiles à la prise de décision.",
+      titre: "Développement & Data",
+      sousTitre: "Programmer pour exploiter les données",
+      description: "Approfondir la programmation et les bases de données pour construire des applications et des outils qui transforment les données en informations utiles.",
       icon: "BarChart3",
-      tags: ["SQL", "Python", "Power BI", "Excel"],
+      tags: ["Python", "SQL", "Développement", "Data"],
     },
     {
       id: "ia",
       titre: "Intelligence artificielle",
       sousTitre: "Développer progressivement mon expertise en IA",
-      description: "Développer mes compétences en intelligence artificielle et en machine learning pour intégrer progressivement des solutions intelligentes aux systèmes d’information.",
+      description: "Développer mes compétences en machine learning et programmer des fonctionnalités intelligentes à intégrer aux applications et aux systèmes d'information.",
       icon: "BrainCircuit",
-      tags: ["Python", "Machine Learning", "IA générative", "Data"],
+      tags: ["Python", "Machine Learning", "IA générative", "API"],
     },
     {
       id: "systemes-intelligents",
       titre: "Systèmes intelligents",
-      sousTitre: "Data + IA + Systèmes d'information",
-      description: "À terme, concevoir des systèmes capables d’exploiter les données et l’intelligence artificielle pour automatiser certaines tâches et accompagner la prise de décision.",
+      sousTitre: "Applications, données et IA",
+      description: "À terme, concevoir et développer des applications qui exploitent les données et l'IA pour automatiser certaines tâches et accompagner la prise de décision.",
       icon: "Sparkles",
-      tags: ["IA", "Data", "Automatisation", "SI"],
+      tags: ["Développement", "Data", "IA", "Automatisation", "SI"],
     },
   ],
   atouts: ["Créatif et innovant", "Résolution de problèmes", "Apprentissage rapide", "Esprit d'équipe"],
