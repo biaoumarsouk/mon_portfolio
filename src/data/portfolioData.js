@@ -23,7 +23,7 @@ export const TOPO = [
   },
   {
     id: 'data',
-    t: 'Data · DABI',
+    t: 'Data-IA',
     s: 'SQL · Python',
     x: 82,
     y: 20,
@@ -86,14 +86,14 @@ export const portfolioData = {
     actif: true,
     statut: "Recherche active",
     types: ["Alternance"],
-    intitule: "À la recherche d'une alternance en Data & Business Intelligence",
+    intitule: "À la recherche d'une alternance pour un Master MIAGE",
     details:
-      "En fin de formation en L3 MIAGE à l'ISTIC, je recherche une alternance en Data & Business Intelligence pour poursuivre en Master DABI.",
+      "Actuellement en L3 MIAGE à l'ISTIC, je recherche une alternance pour poursuivre mes études en Master MIAGE à la rentrée 2027.",
     disponibilite: "À partir de septembre 2027",
     rythme: "Alternance",
     lieu: "Rennes et alentours, ou à distance",
     domaines: ["Systèmes d'information", "Data et BI", "Développement web et mobile"],
-    misAJour: "Octobre 2026",
+    misAJour: "Décembre 2026",
   },
 
   aPropos: {
