@@ -78,7 +78,7 @@ export const portfolioData = {
     disponibilite: "À partir de septembre 2027",
     rythme: "Alternance",
     lieu: "Rennes et alentours, ou à distance",
-    domaines: ["Systèmes d'information", "Data et BI", "Développement web full-stack"],
+    domaines: ["Systèmes d'information", "Data et BI", "Développement full-stack"],
     misAJour: "Décembre 2026", // affiché dans la fenêtre d'accueil (laisse vide "" pour le masquer)
   },
 
